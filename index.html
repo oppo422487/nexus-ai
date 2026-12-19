@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Download Nexa AI for Windows, a desktop assistant with owner voice verification and phone control.">
+  <meta name="color-scheme" content="dark">
+  <title>Nexa AI for Windows</title>
+  <style>
+    :root{font-family:"Segoe UI",system-ui,sans-serif;color:#f3eef9;background:#101015;line-height:1.6}
+    *{box-sizing:border-box}
+    body{margin:0;background:radial-gradient(ellipse at 85% 5%,#302043 0,transparent 42%)}
+    a{color:#d6bbff}
+    main,header,footer{width:min(1040px,calc(100% - 42px));margin:auto}
+    header{display:flex;justify-content:space-between;align-items:center;padding:24px 0;border-bottom:1px solid #41364c}
+    header strong{font-size:1.35rem;letter-spacing:-.04em}
+    header a{font-size:.92rem}
+    .hero{padding:clamp(56px,11vw,120px) 0 60px}
+    h1{font-size:clamp(3rem,9vw,6rem);letter-spacing:-.08em;line-height:1;margin:0 0 20px}
+    h2{font-size:1.4rem;letter-spacing:-.025em;margin:0 0 9px}
+    p{margin:0 0 18px;color:#c4b8cf}
+    .intro{max-width:46ch;font-size:clamp(1.05rem,2vw,1.3rem)}
+    .download{display:inline-block;background:#d5b5ff;color:#231331;text-decoration:none;font-weight:700;border-radius:9px;padding:14px 21px;margin:8px 0}
+    .download:hover{background:#ead8ff}
+    a:focus-visible{outline:3px solid #fff;outline-offset:5px}
+    .requirements{font-size:.93rem;margin-top:8px}
+    .features{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    article{padding:25px;background:#1a1520;border:1px solid #403348;border-radius:14px}
+    article p{margin:0}
+    .setup{padding:54px 0}
+    ol{padding-left:22px;color:#d6ccdf}
+    li{padding:4px 0}
+    code{overflow-wrap:anywhere;color:#f0deff}
+    footer{padding:21px 0 34px;border-top:1px solid #41364c;font-size:.9rem;color:#aea2bb}
+    @media(max-width:560px){.features{grid-template-columns:1fr}.hero{padding-bottom:38px}}
+  </style>
+</head>
+<body>
+  <header><strong>Nexa AI</strong><a href="#setup">Setup</a></header>
+  <main>
+    <section class="hero">
+      <h1>Nexa AI for Windows</h1>
+      <p class="intro">A desktop assistant you can talk to and control from your phone.</p>
+      <a class="download" href="Nexa-AI-IDP-Windows.zip" download>Download for Windows</a>
+      <p class="requirements">64-bit Windows · Internet access · Your own Gemini API key</p>
+    </section>
+    <section class="features" aria-label="Features">
+      <article><h2>Owner Voice</h2><p>Enroll your voice in Settings. Nexa checks each spoken command locally against your saved profile. Recognition can vary with your microphone and surroundings.</p></article>
+      <article><h2>Phone control</h2><p>Scan the pairing QR code in Nexa and send typed commands from your phone while both devices are on the same trusted Wi-Fi network.</p></article>
+    </section>
+    <section class="setup" id="setup">
+      <h2>Get started</h2>
+      <ol>
+        <li>Download and extract the ZIP.</li>
+        <li>Run <code>INSTALL_AND_START.cmd</code>. First run installs dependencies. If needed, use Windows Package Manager or install 64-bit Python 3.12 from <a href="https://www.python.org/downloads/windows/">python.org</a>.</li>
+        <li>Enter a Gemini API key with access to Gemini Live.</li>
+        <li>Open <strong>Settings → Owner voice</strong> to enable spoken commands. For phone control, open <strong>Remote Control</strong> and scan the QR code.</li>
+      </ol>
+    </section>
+  </main>
+  <footer>IDP project · Based on <a href="https://github.com/FatihMakes/Mark-LVI">Mark LVI by FatihMakes</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></footer>
+</body>
+</html>
